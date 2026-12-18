@@ -17,3 +17,4 @@
 |---|---|---|---|
 | 动画 | かつて魔法少女と悪は敵対していた。<br>（曾经，魔法少女和邪恶相互为敌。） | OP「未完成ランデヴー」 | [Katsute Mahou Shoujo to Aku wa Tekitai shiteita.ass](Animation/Katsute%20Mahou%20Shoujo%20to%20Aku%20wa%20Tekitai%20shiteita.ass) |
 | 游戏 | LOST:SMILE memories+promises | OP「White Promise」 | [LOST SMILE memories & promises.ass](Game/LOST%20SMILE%20memories%20%26%20promises.ass) |
+| 游戏 | サクラノ詩 -櫻の森の上を舞う-<br>（樱之诗 -在樱花之森上飞舞-） | OP「櫻ノ詩」 | [Sakura no Uta.ass](Game/Sakura%20no%20Uta.ass) |
